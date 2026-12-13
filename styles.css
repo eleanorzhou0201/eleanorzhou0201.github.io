@@ -539,7 +539,7 @@ a:hover {
 .contact-item .contact-primary {
   margin-bottom: 1rem;
 
-  color: var(--accent);
+  color: var(--text);
   font-size: 1.05rem;
 }
 
