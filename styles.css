@@ -540,6 +540,7 @@ a:hover {
   margin-bottom: 1rem;
 
   color: var(--text);
+  font-family: var(--serif);
   font-size: 1.05rem;
 }
 
