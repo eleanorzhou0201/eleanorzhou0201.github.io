@@ -919,3 +919,10 @@ main {
   font-size: 1.08rem;
   line-height: 1.68;
 }
+
+/* Contact: Email addresses and ORCID typography */
+
+#contact .contact-primary,
+#contact a[href*="orcid.org"] {
+    font-family: "Cormorant Garamond", Georgia, serif;
+}
