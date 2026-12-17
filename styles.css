@@ -927,6 +927,7 @@ main {
     font-family: "Cormorant Garamond", Georgia, serif;
     font-size: 1.10rem;
     font-weight: 500;
+    color: var(--accent);
 }
 
 /* About: body typography */
