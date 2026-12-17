@@ -943,3 +943,7 @@ main {
     font-family: var(--serif);
     font-weight: 400;
 }
+
+.publication-title {
+    font-weight: 400;
+}
