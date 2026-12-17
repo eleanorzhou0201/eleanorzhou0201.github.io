@@ -928,3 +928,18 @@ main {
     font-size: 1.20rem;
     font-weight: 500;
 }
+
+/* About: body typography */
+
+.about-text {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 1.25rem;
+    font-weight: 500;
+}
+
+/* Preserve Kant's quotation */
+
+.about-text .personal-note {
+    font-family: var(--serif);
+    font-weight: 400;
+}
